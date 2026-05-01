@@ -1,6 +1,7 @@
-# ✅ CheckMate - Premium To-Do App
+# ✅ CheckMate – Premium To-Do App
 
-A beautiful, production-ready checklist & to-do application built with Flutter.
+A modern, production-ready checklist & task management app built with Flutter.
+Designed with a premium dark theme and gold accents, focused on performance, usability, and smooth UX.
 
 **Dark theme with gold accents** | **Offline-first** | **Cross-platform**
 
@@ -153,6 +154,13 @@ checkmate/
 | Swipe Actions | flutter_slidable |
 
 ---
+
+## 📸 Screenshots
+
+![Home](assets/screenshots/home.jpeg)
+![Tasks](assets/screenshots/tasks.jpeg)
+![Complete](assets/screenshots/complete.jpeg)
+
 
 ## 👤 Author
 
